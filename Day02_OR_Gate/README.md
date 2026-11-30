@@ -1,4 +1,4 @@
-# Day 01 - OR Gate
+# Day 02 - OR Gate
 
 ## Objective
 Design and simulate a 2-input OR gate using Verilog.
