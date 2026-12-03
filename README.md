@@ -1,0 +1,62 @@
+# 100 Days of VLSI
+
+A structured journey to learn Verilog, Digital Design, Verification, and VLSI fundamentals through 100 hands-on projects.
+
+## Progress Tracker
+
+### Logic Gates
+
+✅ Day 01 - AND Gate
+
+✅ Day 02 - OR Gate
+
+✅ Day 03 - NOT Gate
+
+✅ Day 04 - NAND Gate
+
+✅ Day 05 - NOR Gate
+
+⬜ Day 06 - XOR Gate
+
+⬜ Day 07 - XNOR Gate
+
+### Arithmetic Circuits
+
+⬜ Day 08 - Half Adder
+
+⬜ Day 09 - Full Adder
+
+⬜ Day 10 - Half Subtractor
+
+⬜ Day 11 - Full Subtractor
+
+### Multiplexers and Encoders
+
+⬜ Day 12 - 2:1 Multiplexer
+
+⬜ Day 13 - 4:1 Multiplexer
+
+⬜ Day 14 - 1:2 Demultiplexer
+
+⬜ Day 15 - Decoder
+
+⬜ Day 16 - Encoder
+
+⬜ Day 17 - Priority Encoder
+
+### More Days Coming...
+
+The journey continues toward sequential circuits, FSMs, communication protocols, FIFOs, memory design, and processor architecture.
+
+## Tools Used
+
+- Verilog
+- Icarus Verilog
+- GTKWave
+- VS Code
+- Git
+- GitHub
+
+## Goal
+
+Build strong VLSI fundamentals through consistent daily practice and project-based learning.
