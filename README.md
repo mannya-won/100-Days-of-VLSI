@@ -16,7 +16,7 @@ A structured journey to learn Verilog, Digital Design, Verification, and VLSI fu
 
 ✅ Day 05 - NOR Gate
 
-⬜ Day 06 - XOR Gate
+✅ Day 06 - XOR Gate
 
 ⬜ Day 07 - XNOR Gate
 
