@@ -22,7 +22,7 @@ A structured journey to learn Verilog, Digital Design, Verification, and VLSI fu
 
 ### Arithmetic Circuits
 
-⬜ Day 08 - Half Adder
+✅ Day 08 - Half Adder
 
 ⬜ Day 09 - Full Adder
 
