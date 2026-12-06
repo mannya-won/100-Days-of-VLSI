@@ -45,4 +45,4 @@ The Half Adder is implemented using:
 - XOR gate for SUM output
 - AND gate for CARRY output
 
-See the circuit diagram in `CIRCUIT_DIAGRAM.drawio.png`.
+![Circuit Diagram](CIRCUIT_DIAGRAM.drawio.png)
