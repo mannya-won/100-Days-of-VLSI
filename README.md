@@ -24,7 +24,7 @@ A structured journey to learn Verilog, Digital Design, Verification, and VLSI fu
 
 ✅ Day 08 - Half Adder
 
-⬜ Day 09 - Full Adder
+✅ Day 09 - Full Adder
 
 ⬜ Day 10 - Half Subtractor
 
