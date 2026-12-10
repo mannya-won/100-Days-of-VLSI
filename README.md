@@ -28,7 +28,7 @@ A structured journey to learn Verilog, Digital Design, Verification, and VLSI fu
 
 ✅ Day 10 - Half Subtractor
 
-⬜ Day 11 - Full Subtractor
+✅ Day 11 - Full Subtractor
 
 ### Multiplexers and Encoders
 
