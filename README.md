@@ -32,7 +32,7 @@ A structured journey to learn Verilog, Digital Design, Verification, and VLSI fu
 
 ### Multiplexers and Encoders
 
-⬜ Day 12 - 2:1 Multiplexer
+✅ Day 12 - 2:1 Multiplexer
 
 ⬜ Day 13 - 4:1 Multiplexer
 
