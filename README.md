@@ -34,7 +34,7 @@ A structured journey to learn Verilog, Digital Design, Verification, and VLSI fu
 
 ✅ Day 12 - 2:1 Multiplexer
 
-⬜ Day 13 - 4:1 Multiplexer
+✅ Day 13 - 4:1 Multiplexer
 
 ⬜ Day 14 - 1:2 Demultiplexer
 
