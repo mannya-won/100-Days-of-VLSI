@@ -38,7 +38,7 @@ A structured journey to learn Verilog, Digital Design, Verification, and VLSI fu
 
 ✅ Day 14 - 8:1 Multiplexer
 
-⬜ Day 15 - Decoder
+✅ Day 15 - 1:2 Demultiplexer
 
 ⬜ Day 16 - Encoder
 
