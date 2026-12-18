@@ -40,7 +40,7 @@ A structured journey to learn Verilog, Digital Design, Verification, and VLSI fu
 
 ✅ Day 15 - 1:2 Demultiplexer
 
-⬜ Day 16 - Encoder
+✅ Day 16 - 1:4 Demultiplexer
 
 ⬜ Day 17 - Priority Encoder
 
