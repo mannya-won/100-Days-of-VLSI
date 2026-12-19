@@ -42,7 +42,7 @@ A structured journey to learn Verilog, Digital Design, Verification, and VLSI fu
 
 ✅ Day 16 - 1:4 Demultiplexer
 
-⬜ Day 17 - Priority Encoder
+✅ Day 17 - 1:8 Demultiplexer
 
 ### More Days Coming...
 
@@ -56,6 +56,7 @@ The journey continues toward sequential circuits, FSMs, communication protocols,
 - VS Code
 - Git
 - GitHub
+- drawio
 
 ## Goal
 
