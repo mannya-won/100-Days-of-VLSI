@@ -46,7 +46,9 @@ A structured journey to learn Verilog, Digital Design, Verification, and VLSI fu
 
 ✅ Day 18 - 1:2 Decoder
 
-✅ Day 18 - 2:4 Decoder
+✅ Day 19 - 2:4 Decoder
+
+✅ Day 20 - 3:8 Decoder
 
 ### More Days Coming...
 
