@@ -54,6 +54,8 @@ A structured journey to learn Verilog, Digital Design, Verification, and VLSI fu
 
 ✅ Day 22 - 2:1 Encoder
 
+✅ Day 23 - 4:2 Encoder
+
 ### More Days Coming...
 
 The journey continues toward sequential circuits, FSMs, communication protocols, FIFOs, memory design, and processor architecture.
