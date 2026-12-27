@@ -96,7 +96,7 @@ The validity detection circuit uses AND, NOT, and OR operations to identify the 
 
 ## Circuit Diagram
 
-CIRCUIT_DIAGRAM.png
+![Circuit Diagram](CIRCUIT_DIAGRAM.png)
 
 ## Verilog Design Code
 
@@ -232,7 +232,7 @@ The design was compiled and simulated using Icarus Verilog, and the output wavef
 
 ## Output Waveform
 
-OUTPUT_WAVE.png
+![Output Waveform](OUTPUT_WAVE.png)
 
 ### Observations
 
